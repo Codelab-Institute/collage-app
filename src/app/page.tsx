@@ -884,10 +884,9 @@ export default function Home() {
                 className="relative mx-auto overflow-hidden rounded-lg bg-zinc-200 dark:bg-zinc-800"
                 style={{
                   aspectRatio: `${gridRows} / ${gridCols}`,
+                  width: "100%",
                   maxHeight: "70vh",
-                  height: "70vh",
-                  width: "auto",
-                  maxWidth: "100%",
+                  maxWidth: `calc(70vh * ${gridRows} / ${gridCols})`,
                 }}
               >
                 <CroppableImage
